@@ -1056,7 +1056,7 @@
 
     if (lightboxFullImg) {
       lightboxFullImg.src = imageSrc || 'assets/parents_caricature.jpg';
-      lightboxFullImg.alt = imageAlt || 'Mommy, Daddy & Princess Srinika';
+      lightboxFullImg.alt = imageAlt || 'Mommy, Daddy & Princess Sreenika';
     }
     if (lightboxImageTitle && titleText) {
       lightboxImageTitle.textContent = titleText;
@@ -1091,8 +1091,8 @@
       e.preventDefault();
       openImageLightbox(
         'assets/parents_caricature.jpg',
-        'Heartwarming caricature illustration of Sounak and his wife holding their baby girl Srinika',
-        'Mommy, Daddy & Princess Srinika',
+        'Heartwarming caricature illustration of Sounak and his wife holding their baby girl Sreenika',
+        'Mommy, Daddy & Princess Sreenika',
         'A beautiful new beginning filled with infinite love, sweet lullabies, and endless blessings.'
       );
     });
@@ -1111,7 +1111,7 @@
       openImageLightbox(
         parentsCaricatureImg.src,
         parentsCaricatureImg.alt,
-        'Mommy, Daddy & Princess Srinika',
+        'Mommy, Daddy & Princess Sreenika',
         'A beautiful new beginning filled with infinite love, sweet lullabies, and endless blessings.'
       );
     });
@@ -1149,10 +1149,10 @@
     const babyGiggles = [
       'Giggle! 👶💖',
       'Peekaboo! ✨',
-      'I am Srinika! 👑',
+      'I am Sreenika! 👑',
       'Hehe! 🌸',
       'Coo coo! 💕',
-      'Princess Srinika! 👑',
+      'Princess Sreenika! 👑',
       'Sweet Baby! 🎀'
     ];
     let bubbleTimeout;
